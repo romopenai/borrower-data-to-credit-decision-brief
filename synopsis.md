@@ -1,0 +1,3 @@
+# Synopsis
+
+Credit decision briefs are the internal documents analysts prepare to help lenders, investment teams, or risk committees decide whether to move forward with an opportunity. In real life, building one is often tedious and time-consuming because the analyst has to sift through operating metrics, leverage and liquidity data, peer context, and qualitative diligence notes, then turn all of that into a clear recommendation, key risks, mitigants, and follow-up questions. This demo shows how ChatGPT for Excel can dramatically speed up that workflow by reasoning across the underlying borrower data and helping populate a polished, committee-ready brief directly inside Excel, reducing the manual effort required to go from spreadsheet inputs to decision-ready output.
